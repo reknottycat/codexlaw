@@ -32,3 +32,8 @@ python scripts/check_config.py
 - [项目状态](docs/project-status-2026-09-06.md) · [全量重建计划](docs/rebuild-plan.md) · [Harness 说明稿](docs/harness-video-narration.md)
 - [Kimi K3 实时数据验收](benchmark/ACCEPTANCE-2026-09-03-k3-65536.md) · [真实数据验收快照](benchmark/ACCEPTANCE-2026-09-03.md)
 - [离线向量 RAG 项目对照](benchmark/OFFLINE-VECTOR-RAG-PROJECT-AB-2026-09-03-minimax-m3.md) · [Lawgent 与 CodexLaw 项目对照](benchmark/PROJECT-AB-2026-09-03-minimax-m3.md)
+
+## 验证地图 / Verification map
+
+见 [docs/verification-map.md](docs/verification-map.md)（版本绑定的验证入口、正反例与未核边界）。
+See [docs/verification-map.md](docs/verification-map.md) for the version-bound verification map.
